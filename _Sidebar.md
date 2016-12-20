@@ -1,9 +1,8 @@
-# Buy The All New
-# Honda Acord
+# Buy The All New Honda Accord
 
 
-# Don't Forgert
-# FRYS Sales 
 
-# Bananas are
-# Free Next week!!
+# Don't Forget Fry Sales
+
+
+# Bananas are Free Next week!!
