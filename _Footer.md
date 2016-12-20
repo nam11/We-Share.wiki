@@ -1,0 +1,1 @@
+In the comment section. You can share text and pictures with everyone and your friends!!!
